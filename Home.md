@@ -62,7 +62,9 @@ python3 -m pip install --upgrade pip
 
 IF WINDOWS
 
-#Test sample .mp4 video for impacts .\win-detect.bat
+#Test sample .mp4 video for impacts 
+
+.\win-detect.bat
 
 IF LINUX #Test sample .mp4 video for impacts
 
@@ -72,7 +74,7 @@ Look for results in run\detect\predict\impactTest1.mp4
 
 That's it!
 
-You can check for impacts on videos, inages or gifs
+You can check for impacts on videos, images or gifs
 
 ![JAIID](https://www.mycyberdevops.com/wp-content/uploads/2023/11/detects-sample-1536x1380.png)
 
